@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Tomíkovo kouzelné dobrodružství</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=MedievalSharp&display=swap" rel="stylesheet">
+<style>
+  /* VOICE  occasion – dětská hra, pohádková noc v kouzelnické škole
+     IDEA   ilustrovaná pohádková kniha, která ožívá pod prstem
+     PICTURE celé plátno 16:9 se scénou, postavami a kouzly
+     COLOUR noční modrofialová, nebelvírská červená, zlatá
+     TYPE   MedievalSharp (nadpisy) + Baloo 2 (text)
+     LAYOUT plátno vycentrované, letterbox na tmavém pozadí */
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; background: #070a1e; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 30%, #1a1f4f 0%, #070a1e 70%);
+  }
+  #game { display: block; touch-action: none; cursor: none; box-shadow: 0 0 60px rgba(0,0,0,.6); }
+  #rotate {
+    position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+    background: #0d1236; color: #ffe9a8; font: 700 22px 'Baloo 2', sans-serif; text-align: center; padding: 24px; z-index: 5;
+  }
+  #rotate svg { width: 90px; height: 90px; animation: rot 2s ease-in-out infinite; }
+  @keyframes rot { 0%, 30% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }
+  @media (orientation: portrait) and (max-width: 820px) { #rotate { display: flex; } }
+  @media (prefers-reduced-motion: reduce) { #rotate svg { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Kouzelná hra pro děti"></canvas>
+<div id="rotate">
+  <svg viewBox="0 0 64 64" fill="none" stroke="#f4c430" stroke-width="4" stroke-linecap="round"><rect x="18" y="6" width="28" height="52" rx="6"/><circle cx="32" cy="50" r="2.5" fill="#f4c430"/></svg>
+  <div>Otoč prosím telefon naležato</div>
+</div>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/art.js"></script>
+<script src="js/art2.js"></script>
+<script src="js/scenes1.js"></script>
+<script src="js/scenes2.js"></script>
+<script src="js/scenes3.js"></script>
+<script src="js/scenes4.js"></script>
+<script src="js/scenes5.js"></script>
+</body>
+</html>
